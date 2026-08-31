@@ -51,14 +51,19 @@ This repo will grow over time. Projects are grouped by complexity to help you bu
 ✅ = Implemented & ready to run
 💡 = Planned or conceptual for now
 
-| Level           | Project                         | Concepts Practiced                     | Status |
-| --------------- | ------------------------------- | -------------------------------------- | ------ |
-| 🟢 Beginner     | Simple ChatBot with Memory      | Interactive session, short-term memory | ✅     |
-| 🟢 Beginner     | Zero/Few-Shot Prompt Playground | Prompt patterns, zero-shot thinking    | 💡     |
-| 🟡 Intermediate | LLM Agent Debate                | System prompts, disagreement modeling  | ✅     |
-| 🟡 Intermediate | Role-Based Support Assistant    | Formatting, role control               | 💡     |
-| 🔴 Advanced     | Retrieval QA from Local Docs    | Vectorstores, retrieval chain          | 💡     |
-| 🔴 Advanced     | Multi-Agent Task Planner        | LangGraph, agent chaining              | 💡     |
+| Level           | Project                          | Concepts Practiced                     | Status |
+| --------------- | -------------------------------- | -------------------------------------- | ------ |
+| 🟢 Beginner     | Simple ChatBot with Memory       | Interactive session, short-term memory | ✅     |
+| 🟢 Beginner     | Zero/Few-Shot Prompt Playground  | Prompt patterns, zero-shot thinking    | 💡     |
+| 🟢 Beginner     | Markov Story Generator           | Chain of thought, turn-based dialogue  | ✅     |
+| 🟡 Intermediate | LLM Agent Debate                 | System prompts, disagreement modeling  | ✅     |
+| 🟡 Intermediate | Role-Based Support Assistant     | Formatting, role control               | 💡     |
+| 🟡 Intermediate | Mood Mirror Bot                  | Persona control, zero-shot reasoning   | ✅     |
+| 🟡 Intermediate | Tool-Call Joke Generator         | Tool execution, function calling       | ✅     |
+| 🟡 Intermediate | Weekend Trip Planner Agent       | Tool execution, agent-like behavior    | ✅     |
+| 🔴 Advanced     | Retrieval QA from Local Docs     | Vectorstores, retrieval chain          | ✅     |
+| 🔴 Advanced     | Multi-Agent Task Planner         | LangGraph, agent chaining              | 💡     |
+| 🔴 Advanced     | Auto Tracing with LangSmith      | Tracing, observability                 | ✅     |
 
 ---
 
